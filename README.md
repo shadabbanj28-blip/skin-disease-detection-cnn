@@ -1,7 +1,9 @@
-# 🧬 Skin Disease Detection using CNN  
+# 🧬 Skin Disease Detection using CNN
 
 ## 📌 Project Overview  
-This project implements a Convolutional Neural Network (CNN) model for classification of skin disease images using deep learning techniques.
+This repository contains a Convolutional Neural Network (CNN) model built using TensorFlow/Keras for multi-class classification of skin disease images.
+
+---
 
 ## 🛠 Technologies Used  
 - Python  
@@ -10,18 +12,35 @@ This project implements a Convolutional Neural Network (CNN) model for classific
 - Matplotlib  
 - Google Colab  
 
-## ⚙️ Methodology  
-- Image preprocessing  
-- Dataset splitting (training & validation)  
-- CNN model training  
-- Model evaluation using accuracy  
+---
 
-## 🎯 Learning Outcome  
-- Understanding of CNN architecture  
-- Experience with biological image classification  
-- Exposure to dataset preprocessing and evaluation metrics  
+## ⚙️ Methodology  
+- Image preprocessing and resizing  
+- Dataset splitting (training & validation)  
+- CNN model architecture setup  
+- Model training and evaluation  
+
+---
+
+## 📊 Results  
+- Achieved ~68.2% validation accuracy on the test dataset  
+---
+
+## 🔍 Sample Predictions  
+<img width="895" height="215" alt="image" src="https://github.com/user-attachments/assets/dc5c36f0-cfa2-407f-b80a-c7f50ab4c8c8" />
+
+
+
+---
+
+## 📁 Notebook  
+View the full implementation:  
+https://github.com/shadabbanj28-blip/skin-disease-detection-cnn/blob/main/skin-disease-detection.ipynb
+
+---
 
 ## 👤 Author  
-Shadab Anjum  
+**Shadab Anjum**  
 B.Tech Biotechnology (2024–2028)  
-Galgotias University  
+GitHub: https://github.com/shadabbanj28-blip  
+LinkedIn: linkedin.com/in/shadab-anjum-623649330
